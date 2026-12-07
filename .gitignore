@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+.DS_Store
+
+# Generated when you run the tools. They can contain customer data: keep them out of git.
+missed-call-textback/leads.csv
+review-reply-drafter/drafts.csv
+estimate-follow-up/followups.md
+document-intake/invoices.csv
+document-intake/inbox/*.pdf
+document-intake/processed/
